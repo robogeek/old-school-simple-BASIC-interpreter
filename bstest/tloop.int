@@ -1,0 +1,9 @@
+ line 10  rlabel LP2 rlabel LP1 enter dlabel LP0 
+ line 20  pushstate 4  var 192 a  var 192 b  popstate 
+ line 30  var 192 a  val 192  var 192 b  val 192  r==  not rlabel LP1 if 
+ line 40  var 64 a%  var 192 a  val 192  rtoi  store 64 pop 
+ line 50  var 64 b%  var 192 b  val 192  rtoi  store 64 pop 
+ line 60  scon "a:"  var 192 a  val 192  rtoa  ;  scon " a%:"  ;  var 64 a%  val 64  itoa  ;  scon " b:"  ;  var 192 b  val 192  rtoa  ;  scon " b%:"  ;  var 64 b%  val 64  itoa  ;  scon "\n" ;  print 
+ line 70  dlabel LP2 rlabel LP0 goto dlabel LP1 exitlp 
+ line 80  scon "Done."  scon "\n" ;  print 
+ line 90  end 

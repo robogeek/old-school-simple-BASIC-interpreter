@@ -1,0 +1,10 @@
+10 a=3.0
+20 input b
+30 if a==b then goto 100 else goto 70
+40 print "failed"
+50 stop
+70 print rtoa(a);" != ";rtoa(b)
+80 goto 20
+100 print rtoa(a);" == ";rtoa(b)
+110 goto 20
+120 end

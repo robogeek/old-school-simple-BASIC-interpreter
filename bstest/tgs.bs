@@ -1,0 +1,11 @@
+10 a%=0
+20 while ( a%<20 )
+29 print itoa(a%),
+30 gosub 100
+31 print itoa(a%),
+40 elihw
+50 print "Done."
+60 stop
+100 a%=a%+1
+110 return
+120 end

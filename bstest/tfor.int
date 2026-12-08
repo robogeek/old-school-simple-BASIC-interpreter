@@ -1,0 +1,8 @@
+ line 5  var 64 j%  icon 1  icon 10  icon 0  rlabel FOR2 rlabel FOR1 enter icon 0 rlabel FOR1 dlabel FOR0 for 
+ line 7  var 64 j%  val 64  itoa  scon "    "  ;  scon "" ;  print 
+ line 10  var 64 i%  icon 1  icon 10  icon 0  rlabel FOR5 rlabel FOR4 enter icon 0 rlabel FOR4 dlabel FOR3 for 
+ line 20  var 64 i%  val 64  itoa  scon "   "  ;  scon "" ;  print 
+ line 30  dlabel FOR5  var 64 i%  next rlabel FOR3 goto dlabel FOR4 exitlp 
+ line 32  scon ""  scon "\n" ;  print 
+ line 35  dlabel FOR2  var 64 j%  next rlabel FOR0 goto dlabel FOR1 exitlp 
+ line 50  end 

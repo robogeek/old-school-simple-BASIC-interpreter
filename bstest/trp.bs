@@ -1,0 +1,5 @@
+10 repeat
+20 print "Guess ";
+30 input a
+40 until ( rtoi(a) == 20 )
+50 end

@@ -1,0 +1,11 @@
+ line 10  var 64 a%  icon 0  store 64 pop 
+ line 20  loopto  var 64 a%  val 64  icon 20  i<  while 
+ line 29  var 64 a%  val 64  itoa  scon "	" ;  print 
+ line 30  gosub 100 
+ line 31  var 64 a%  val 64  itoa  scon "	" ;  print 
+ line 40  elihw 
+ line 50  scon "Done."  scon "\n" ;  print 
+ line 60  stop 
+ line 100  var 64 a%  var 64 a%  val 64  icon 1  i+  store 64 pop 
+ line 110  return 
+ line 120  end 

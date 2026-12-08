@@ -1,0 +1,6 @@
+ line 5  scon "Start please."  scon "\n" ;  print 
+ line 6  input  var 32 a$  elst 
+ line 10  var 0 i  con 1  con 10000  con 0  con 0 for 
+ line 20  var 0 i  next 
+ line 30  scon "Done."  scon "\n" ;  print 
+ line 40  end 

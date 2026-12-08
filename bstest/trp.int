@@ -1,0 +1,5 @@
+ line 10  rlabel REP1 rlabel REP2 enter dlabel REP0 
+ line 20  scon "Guess "  print 
+ line 30  pushstate 4  var 192 a  popstate 
+ line 40  dlabel REP1  var 192 a  val 192  rtoi  icon 20  i==  not rlabel REP0 if dlabel REP2 exitlp 
+ line 50  end 

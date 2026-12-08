@@ -1,0 +1,11 @@
+ line 9  scon "Guess a number "  scon "" ;  print 
+ line 10  pushstate 4  var 192 a  popstate 
+ line 20  rlabel WH2 rlabel WH1 enter dlabel WH0  var 192 a  val 192  rtoi  icon 20  i<>  rlabel WH1 if 
+ line 25  rlabel LN100 gosub 
+ line 30  dlabel WH2 rlabel WH0 goto dlabel WH1 exitlp 
+ line 40  scon "You guessed it!"  scon "\n" ;  print 
+ line 100  scon "Do it again "  scon "" ;  print 
+ line 110  pushstate 4  var 192 a  popstate 
+ line 111  scon "number is "  var 192 a  val 192  rtoa  ;  scon "\n" ;  print 
+ line 120  return 
+ line 200  end 

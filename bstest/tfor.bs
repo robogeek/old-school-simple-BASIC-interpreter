@@ -1,0 +1,8 @@
+5 for j% = 1 to 10
+7 print itoa(j%);"    ";
+10 for i% = 1 to 10
+20 print itoa(i%);"   ";
+30 next i%
+32 print ""
+35 next j%
+50 end

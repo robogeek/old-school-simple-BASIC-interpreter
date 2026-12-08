@@ -1,0 +1,6 @@
+10 a=1.0
+20 b(3)=2.0
+30 b(2)=1.0
+40 b(1)=0.0
+45 print rtoa(a),rtoa(b(3)),rtoa(b(2)),rtoa(b(1)),rtoa(b(5))
+50 end

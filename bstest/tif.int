@@ -1,0 +1,10 @@
+ line 10  var 192 a  rcon 3.0  store 192 pop 
+ line 20  pushstate 4  var 192 b  popstate 
+ line 30  var 192 a  val 192  var 192 b  val 192  r==  rlabel IF0 if  goto 100  rlabel IF1 go@  dlabel IF0  goto 70  dlabel IF1 
+ line 40  scon "failed"  scon "\n" ;  print 
+ line 50  stop 
+ line 70  var 192 a  val 192  rtoa  scon " != "  ;  var 192 b  val 192  rtoa  ;  scon "\n" ;  print 
+ line 80  goto 20 
+ line 100  var 192 a  val 192  rtoa  scon " == "  ;  var 192 b  val 192  rtoa  ;  scon "\n" ;  print 
+ line 110  goto 20 
+ line 120  end 

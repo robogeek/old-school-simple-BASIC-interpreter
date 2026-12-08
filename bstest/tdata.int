@@ -1,0 +1,7 @@
+ line 10  data  icon 10  dsep  icon 20  dsep  icon 15  dsep  icon 30  dsep  icon 5  dsep  icon 35  dsep  icon 12  dsep  icon 32  dsep  icon 0  dsep 
+ line 20  pushstate 16  var 64 i%  popstate 
+ line 30  var 64 i%  val 64  icon 0  i==  if  goto 200  else 
+ line 40  var 64 i%  val 64  itoa  scon "" ,  print 
+ line 50  goto 20 
+ line 200  scon "\nOut of data"  scon "\n" ;  print 
+ line 210  end 

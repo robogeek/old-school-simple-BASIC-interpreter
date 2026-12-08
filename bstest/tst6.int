@@ -1,0 +1,17 @@
+ line 5  var 64 l%  icon 32000  store 64 pop 
+ line 6  var 64 h%  icon 32000  icon -1 i*  store 64 pop 
+ line 9  scon "trailer==0, input one number at a time."  scon "\n" ;  print 
+ line 10  pushstate 4  var 64 a%  popstate 
+ line 20  var 64 a%  val 64  icon 0  i==  rlabel IF0 if  rlabel LN100 goto  rlabel IF1 goto  dlabel IF0 dlabel IF1 
+ line 30  var 64 a%  val 64  var 64 l%  val 64  i<  rlabel IF2 if  rlabel LN60 goto  rlabel IF3 goto  dlabel IF2 dlabel IF3 
+ line 40  var 64 a%  val 64  var 64 h%  val 64  i>  rlabel IF4 if  rlabel LN80 goto  rlabel IF5 goto  dlabel IF4 dlabel IF5 
+ line 41  scon "made it through	l:"  var 64 l%  val 64  itoa  ;  scon "h:"  ;  var 64 h%  val 64  itoa  ;  scon "a:"  ;  var 64 a%  val 64  itoa  ;  scon "\n" ;  print 
+ line 50  rlabel LN10 goto 
+ line 60  var 64 l%  var 64 a%  val 64  store 64 pop 
+ line 61  scon "a<l	l:"  var 64 l%  val 64  itoa  ;  scon "h:"  ;  var 64 h%  val 64  itoa  ;  scon "a:"  ;  var 64 a%  val 64  itoa  ;  scon "\n" ;  print 
+ line 70  rlabel LN10 goto 
+ line 80  var 64 h%  var 64 a%  val 64  store 64 pop 
+ line 81  scon "a>h	l:"  var 64 l%  val 64  itoa  ;  scon "h:"  ;  var 64 h%  val 64  itoa  ;  scon "a:"  ;  var 64 a%  val 64  itoa  ;  scon "\n" ;  print 
+ line 90  rlabel LN10 goto 
+ line 100  scon "low="  var 64 l%  val 64  itoa  ;  scon "high="  ,  var 64 h%  val 64  itoa  ;  scon "\n" ;  print 
+ line 110  end 

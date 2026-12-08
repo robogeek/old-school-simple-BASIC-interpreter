@@ -1,0 +1,9 @@
+10 loop
+20    input a,b
+30 exitif a==b
+40    a% = rtoi(a)
+50    b% = rtoi(b)
+60    print "a:";(a);" a%:";(a%);" b:";(b);" b%:";(b%)
+70 pool
+80 print "Done."
+90 end

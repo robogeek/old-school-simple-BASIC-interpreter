@@ -1,0 +1,7 @@
+10 data 10,20,15,30,5,35,12,32,0
+20 read i%
+30 if i%==0 then goto 200
+40 print itoa(i%),
+50 goto 20
+200 print "\nOut of data"
+210 end

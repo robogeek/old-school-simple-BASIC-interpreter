@@ -1,0 +1,11 @@
+9 print "Guess a number ";
+10 input a
+20 while ( rtoi(a) <> 20)
+25 gosub 100
+30 elihw
+40 print "You guessed it!"
+100 print "Do it again ";
+110 input a
+111 print "number is ";rtoa(a)
+120 return
+200 end
