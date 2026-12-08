@@ -32,5 +32,20 @@ Another aspect of the design is that the intermediate language used Polish Numer
 As for the BASIC grammar, I must have had a TRS-80 Color Computer at the time, and perhaps used its grammar.  I vaguely remember reading a BASIC manual to get a formal grammar.
 
 
+# Obligatory example program
 
+```basic
+10 loop
+20    input a,b
+30 exitif a==b
+40    a% = rtoi(a)
+50    b% = rtoi(b)
+60    print "a:";(a);" a%:";(a%);" b:";(b);" b%:";(b%)
+70 pool
+80 print "Done."
+90 end
+```
+
+Hurm, this is a loop construct, and "input a,b" must have presented a prompt to ask the user to enter the two values.  The `rtoi` function is a simple cast operation to convert from real to integer.  A variable `a%` must have been an integer variable specifier.
  
+
